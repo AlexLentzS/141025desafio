@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 141025</title>
+    <!-- IMPORTAR CSS -->
+    <link rel="stylesheet" href="desafio14102025.css">
+</head>
+<body>
+    <div class="container">
+    <header>
+      <h1>Desafio 14/10/2025</h1>
+      <p>Exercícios interativos de JavaScript</p>
+    </header>
+
+    <!-- Questão 01 -->
+    <div class="exercise">
+      <h2>Questão 01: Cadastro de Senha</h2>
+      <p>Cadastre uma nova senha:</p>
+      
+      <div class="form-group">
+        <label for="novaSenha">Nova Senha:</label>
+        <input type="password" id="novaSenha" placeholder="Digite sua nova senha">
+      </div>
+      
+      <div class="form-group">
+        <label for="confirmarSenha">Confirmar Senha:</label>
+        <input type="password" id="confirmarSenha" placeholder="Confirme sua nova senha">
+      </div>
+      
+      <button onclick="cadastrarSenha()">
+        <span>Cadastrar Senha</span>
+      </button>
+      
+      <div id="resultadoSenha" class="result"></div>
+    </div>
+
+    <!-- Questão 02 -->
+    <div class="exercise">
+      <h2>Questão 02: Simulação de Empréstimo</h2>
+      <p>Preencha os dados para simular um empréstimo:</p>
+      
+      <div class="form-group">
+        <label for="valorEmprestimo">Valor do Empréstimo (R$):</label>
+        <input type="number" id="valorEmprestimo" placeholder="Digite o valor do empréstimo" step="0.01" min="0">
+      </div>
+      
+      <div class="form-group">
+        <label for="numeroParcelas">Número de Parcelas:</label>
+        <input type="number" id="numeroParcelas" placeholder="Digite a quantidade de parcelas" min="1">
+      </div>
+      
+      <div class="form-group">
+        <label for="salario">Salário (R$):</label>
+        <input type="number" id="salario" placeholder="Digite o salário" step="0.01" min="0">
+      </div>
+      
+      <button onclick="calcularEmprestimo()">
+        <span>Verificar Aprovação</span>
+      </button>
+      
+      <div id="resultadoEmprestimo" class="result"></div>
+    </div>
+
+    <!-- Questão 03 -->
+    <div class="exercise">
+      <h2>Questão 03: Conversão de Unidades</h2>
+      <p>Digite um valor em metros e selecione a unidade para conversão:</p>
+      
+      <div class="form-group">
+        <label for="metros">Valor em Metros:</label>
+        <input type="number" id="metros" placeholder="Digite o valor em metros" step="0.01" min="0">
+      </div>
+      
+      <div class="form-group">
+        <label for="unidade">Converter para:</label>
+        <select id="unidade">
+          <option value="cm">Centímetros</option>
+          <option value="mm">Milímetros</option>
+          <option value="km">Quilômetros</option>
+        </select>
+      </div>
+      
+      <button onclick="converterUnidade()">
+        <span>Converter</span>
+      </button>
+      
+      <div id="resultadoConversao" class="result"></div>
+    </div>
+
+    <!-- Questão 04 -->
+    <div class="exercise">
+      <h2>Questão 04: Teste de Conhecimento</h2>
+      <p>Quanto é 2 + 2?</p>
+      
+      <div class="alternatives">
+        <label class="alternative">
+          <input type="radio" name="resposta" value="3"> 3
+        </label>
+        <label class="alternative">
+          <input type="radio" name="resposta" value="4"> 4
+        </label>
+        <label class="alternative">
+          <input type="radio" name="resposta" value="5"> 5
+        </label>
+        <label class="alternative">
+          <input type="radio" name="resposta" value="6"> 6
+        </label>
+        <label class="alternative">
+          <input type="radio" name="resposta" value="7"> 7
+        </label>
+      </div>
+      
+      <button onclick="verificarResposta()">
+        <span>Verificar Resposta</span>
+      </button>
+      
+      <div id="resultadoResposta" class="result"></div>
+    </div>
+
+    <div class="footer">
+      <p>Desafio 14/10/2025 - Exercícios Interativos</p>
+    </div>
+  </div>
+
+    <!-- IMPORTAR JAVASCRIPT -->
+    <script src="desafio14102025.js"></script>
+</body>
+</html>
